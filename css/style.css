@@ -621,3 +621,53 @@ font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Rob
 
 /* WA trucker build: hero photo placeholder */
 .hero-image-placeholder { background: #eaf4ff; border: 2px dashed #0b666b; border-radius: 12px; color: #0b666b; padding: 48px 20px; text-align: center; font-weight: 700; }
+
+/* ============================================================
+   WA trucker redesign — sampled from the original page PDF
+   (truckdriverwageclaim.com print, 11/12/25): dark navy hero
+   over mountain photo, white + sky-blue headline, gold logo
+   and buttons, tan section, dark objections section, navy
+   closing with cream serif headlines. Middle-age working-
+   class audience: darker, heavier, no peach.
+   ============================================================ */
+body { background: #0e2233; color: #1c2733; }
+.topbar { background: #0a1a29; color: #d7e3ee; }
+.site-header { background: #0e2233; }
+.hero {
+  background:
+    linear-gradient(180deg, rgba(10,26,41,0.55) 0%, rgba(14,34,51,0.88) 78%),
+    linear-gradient(160deg, #2c4a63 0%, #16283a 55%, #0e2233 100%);
+  color: #ffffff;
+}
+.hero-eyebrow { color: #f2b63c; letter-spacing: 0.18em; }
+.hero-title { color: #ffffff; font-family: "Archivo", "Nunito", sans-serif; font-weight: 800; }
+.hero-title mark { background: none; color: #4db8e8; }
+.hero-sub { color: #e8f1f8; }
+.hero-note { color: #f2b63c; font-weight: 700; }
+.hero-form { background: #ffffff; color: #1c2733; border-radius: 14px; }
+.form-heading { background: #ffffff; color: #10283e; font-family: "Archivo", "Nunito", sans-serif; font-weight: 800; text-align: left; }
+.form-sub { color: #3c4c5c; text-align: left; }
+.btn--cta {
+  background: linear-gradient(180deg, #d9b878 0%, #b98f45 55%, #9a7434 100%);
+  color: #ffffff; border-radius: 10px; box-shadow: 0 3px 0 #6f5322;
+  font-family: "Archivo", "Nunito", sans-serif; font-weight: 800; letter-spacing: 0.02em;
+}
+.btn--cta:hover { background: linear-gradient(180deg, #e5c78a 0%, #c69c4e 100%); }
+.section--light { background: #ffffff; }
+.section--light .section-title { color: #10283e; font-family: "Archivo", "Nunito", sans-serif; font-weight: 800; }
+.section--tan { background: linear-gradient(180deg, #cfc2ab 0%, #bfb096 100%); }
+.section--tan .section-title { color: #10283e; font-family: "Archivo", "Nunito", sans-serif; font-weight: 800; }
+.section--dark { background: linear-gradient(180deg, #22303c 0%, #141e28 100%); color: #eef3f7; }
+.section--dark .section-title { color: #e8e2d4; font-family: "Archivo", "Nunito", sans-serif; font-weight: 800; }
+.section--dark em { color: #4db8e8; }
+.section--navy { background: linear-gradient(180deg, #122a42 0%, #0a1a29 100%); color: #eef3f7; }
+.section--navy .section-title { color: #e9ddc4; font-family: Georgia, "Times New Roman", serif; font-weight: 700; }
+.section--navy .lead { color: #eef3f7; }
+.photo-placeholder, .hero-image-placeholder {
+  background: linear-gradient(160deg, #2c4a63, #16283a); border: 2px dashed #f2b63c;
+  border-radius: 12px; color: #f2d492; padding: 56px 20px; text-align: center;
+  font-weight: 700; margin: 0 0 24px;
+}
+.photo-placeholder--portrait { max-width: 340px; padding: 90px 20px; }
+.site-footer { background: #e9e9e9; color: #333333; }
+.disclaimer, .footer-base { color: #333333; }
