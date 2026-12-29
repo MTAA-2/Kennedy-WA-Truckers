@@ -62,7 +62,7 @@ body {
 .site-header { background: #ffffff; }
 .header-inner { display: flex; justify-content: space-between; align-items: center; padding-top: 8px; padding-bottom: 0px; }
 .logo { text-decoration: none; color: var(--navy); }
-.logo-text { font-family: "Fredoka", "Nunito", sans-serif; font-weight: 700; font-size: 24px; letter-spacing: 0.01em; }
+.logo-text { font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; font-weight: 700; font-size: 24px; letter-spacing: 0.01em; }
 .logo-amp { color: var(--gold); }
 .header-phone { color: #0b666b; font-size: 16px; font-weight: 600; white-space: nowrap; }
 .logo-size { width: 300px; }
@@ -432,7 +432,7 @@ font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Rob
 }
 .why-point:last-child { margin-bottom: 0; }
 .why-point h3 {
-  font-family: "Fredoka", "Nunito", sans-serif;
+  font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
   font-size: 22px;
   line-height: 1.25;
   color: var(--navy);
@@ -640,7 +640,7 @@ body { background: #0e2233; color: #1c2733; }
   color: #ffffff;
 }
 .hero-eyebrow { color: #f2b63c; letter-spacing: 0.18em; }
-.hero-title { color: #ffffff; font-family: "Archivo", "Nunito", sans-serif; font-weight: 800; }
+.hero-title { color: #ffffff; font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; font-weight: 800; }
 .hero-title mark { background: none; color: #4db8e8; }
 .hero-sub { color: #e8f1f8; }
 .hero-note { color: #f2b63c; font-weight: 700; }
